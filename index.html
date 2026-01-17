@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrulyTech - Product Engineering & AI Solutions Partner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">TrulyTech</div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#what-we-do">What We Do</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 3V5M12 19V21M5 12H3M21 12H19M6.34314 6.34314L4.92893 4.92893M19.0711 19.0711L17.6569 17.6569M6.34314 17.6569L4.92893 19.0711M19.0711 4.92893L17.6569 6.34314M16 12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8C14.2091 8 16 9.79086 16 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+                    <h1 class="hero-title">Project Management Made Simple</h1>
+                    <p class="hero-subtitle">Collaborate, organize, and deliver projects faster with the all-in-one platform your team will love.</p>
+                    <p class="hero-description">Join thousands of teams using TrulyTech to streamline workflows, boost productivity, and achieve better results.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Us</a>
+                        <a href="#features" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">50k+</div>
+                            <div class="stat-label">Active Users</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">4.9/5</div>
+                            <div class="stat-label">User Rating</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">99.9%</div>
+                            <div class="stat-label">Uptime</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="Gemini_Generated_Image_ves8mwves8mwves8.png" alt="TrulyTech Dashboard" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Scroller Section -->
+    <section class="logo-scroller">
+        <div class="logo-scroller-container">
+            <div class="logo-scroller-track">
+                <div class="logo-item">
+                    <div class="logo-image">
+                        <svg viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#4285F4" d="M115.75 47.18c0 12.77-10.47 23.18-23.33 23.18s-23.33-10.41-23.33-23.18C69.09 34.32 79.56 24 92.42 24s23.33 10.32 23.33 23.18zm-23.33-13.09c-7.37 0-13.35 6.01-13.35 13.09 0 7.29 5.98 13.09 13.35 13.09 7.37 0 13.35-5.8 13.35-13.09 0-7.08-5.98-13.09-13.35-13.09z"/>
+                            <path fill="#EA4335" d="M163.75 47.18c0-12.77-10.47-23.18-23.33-23.18s-23.33 10.41-23.33 23.18c0 12.86 10.47 23.18 23.33 23.18s23.33-10.32 23.33-23.18zm-23.33 13.09c-7.37 0-13.35-5.8-13.35-13.09 0-7.08 5.98-13.09 13.35-13.09 7.37 0 13.35 6.01 13.35 13.09 0 7.29-5.98 13.09-13.35 13.09z"/>
+                            <path fill="#FBBC04" d="M209.75 26.34v39.82c0 16.38-13.43 29.84-29.84 29.84s-29.84-13.46-29.84-29.84V26.34h13.09v39.82c0 9.2 7.54 16.75 16.75 16.75s16.75-7.55 16.75-16.75V26.34h13.09z"/>
+                            <path fill="#34A853" d="M225 3.09v65.27c0 16.38-13.43 29.84-29.84 29.84s-29.84-13.46-29.84-29.84V3.09h13.09v65.27c0 9.2 7.54 16.75 16.75 16.75s16.75-7.55 16.75-16.75V3.09H225z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-image">
+                        <svg viewBox="0 0 1083 204" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#F25022" d="M0 0h204v204H0z"/>
+                            <path fill="#7FBA00" d="M293 0h204v204H293z"/>
+                            <path fill="#00A4EF" d="M586 0h204v204H586z"/>
+                            <path fill="#FFB900" d="M879 0h204v204H879z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #FF9900; font-weight: 700; font-size: 1.5rem;">amazon</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #000; font-weight: 400; font-size: 1.75rem; letter-spacing: -0.02em;">Apple</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #0081FB; font-weight: 700; font-size: 1.5rem;">Meta</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #E50914; font-weight: 900; font-size: 1.5rem; letter-spacing: 0.05em;">NETFLIX</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #E31937; font-weight: 700; font-size: 1.5rem;">TESLA</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #FF0000; font-weight: 700; font-size: 1.5rem;">Adobe</div>
+                </div>
+                <!-- Duplicate for seamless loop -->
+                <div class="logo-item">
+                    <div class="logo-image">
+                        <svg viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#4285F4" d="M115.75 47.18c0 12.77-10.47 23.18-23.33 23.18s-23.33-10.41-23.33-23.18C69.09 34.32 79.56 24 92.42 24s23.33 10.32 23.33 23.18zm-23.33-13.09c-7.37 0-13.35 6.01-13.35 13.09 0 7.29 5.98 13.09 13.35 13.09 7.37 0 13.35-5.8 13.35-13.09 0-7.08-5.98-13.09-13.35-13.09z"/>
+                            <path fill="#EA4335" d="M163.75 47.18c0-12.77-10.47-23.18-23.33-23.18s-23.33 10.41-23.33 23.18c0 12.86 10.47 23.18 23.33 23.18s23.33-10.32 23.33-23.18zm-23.33 13.09c-7.37 0-13.35-5.8-13.35-13.09 0-7.08 5.98-13.09 13.35-13.09 7.37 0 13.35 6.01 13.35 13.09 0 7.29-5.98 13.09-13.35 13.09z"/>
+                            <path fill="#FBBC04" d="M209.75 26.34v39.82c0 16.38-13.43 29.84-29.84 29.84s-29.84-13.46-29.84-29.84V26.34h13.09v39.82c0 9.2 7.54 16.75 16.75 16.75s16.75-7.55 16.75-16.75V26.34h13.09z"/>
+                            <path fill="#34A853" d="M225 3.09v65.27c0 16.38-13.43 29.84-29.84 29.84s-29.84-13.46-29.84-29.84V3.09h13.09v65.27c0 9.2 7.54 16.75 16.75 16.75s16.75-7.55 16.75-16.75V3.09H225z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-image">
+                        <svg viewBox="0 0 1083 204" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="#F25022" d="M0 0h204v204H0z"/>
+                            <path fill="#7FBA00" d="M293 0h204v204H293z"/>
+                            <path fill="#00A4EF" d="M586 0h204v204H586z"/>
+                            <path fill="#FFB900" d="M879 0h204v204H879z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #FF9900; font-weight: 700; font-size: 1.5rem;">amazon</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #000; font-weight: 400; font-size: 1.75rem; letter-spacing: -0.02em;">Apple</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #0081FB; font-weight: 700; font-size: 1.5rem;">Meta</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #E50914; font-weight: 900; font-size: 1.5rem; letter-spacing: 0.05em;">NETFLIX</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #E31937; font-weight: 700; font-size: 1.5rem;">TESLA</div>
+                </div>
+                <div class="logo-item">
+                    <div class="logo-text" style="color: #FF0000; font-weight: 700; font-size: 1.5rem;">Adobe</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section id="what-we-do" class="what-we-do">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">WHAT WE DO</span>
+                <h2 class="section-title">We help startups and growing companies</h2>
+            </div>
+            <div class="what-we-do-tabs">
+                <div class="what-we-do-tab active" data-tab="1">
+                    <div class="what-we-do-icon-wrapper">
+                        <svg class="what-we-do-icon" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M240,56v64a8,8,0,0,1-16,0V75.31l-82.34,82.35a8,8,0,0,1-11.32,0L96,123.31,29.66,189.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0L136,140.69,212.69,64H168a8,8,0,0,1,0-16h64A8,8,0,0,1,240,56Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="what-we-do-content">
+                        <h4>Launch MVPs Faster</h4>
+                        <p>Get your product to market quickly with rapid MVP development. Focus on core features that validate your idea.</p>
+                    </div>
+                </div>
+                <div class="what-we-do-tab" data-tab="2">
+                    <div class="what-we-do-icon-wrapper">
+                        <svg class="what-we-do-icon" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm48-88a8,8,0,0,1-8,8H128v40a8,8,0,0,1-16,0V136H96a8,8,0,0,1,0-16h16V96a8,8,0,0,1,16,0v24h40A8,8,0,0,1,176,128Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="what-we-do-content">
+                        <h4>Build Scalable Web and Mobile Products</h4>
+                        <p>Create web and mobile applications that scale from startup to enterprise. Architect solutions that grow with your business.</p>
+                    </div>
+                </div>
+                <div class="what-we-do-tab" data-tab="3">
+                    <div class="what-we-do-icon-wrapper">
+                        <svg class="what-we-do-icon" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-61.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32,0l-32-32a8,8,0,0,1,11.32-11.32L128,180.69l26.34-26.35A8,8,0,0,1,173.66,154.34Zm0-48a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32,0l-32-32a8,8,0,0,1,11.32-11.32L128,132.69l26.34-26.35A8,8,0,0,1,173.66,106.34Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="what-we-do-content">
+                        <h4>Integrate AI into Real-World Applications</h4>
+                        <p>Leverage AI and machine learning to enhance your products with intelligent features, automation, and personalization.</p>
+                    </div>
+                </div>
+                <div class="what-we-do-tab" data-tab="4">
+                    <div class="what-we-do-icon-wrapper">
+                        <svg class="what-we-do-icon" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-61.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32,0l-32-32a8,8,0,0,1,11.32-11.32L128,180.69l26.34-26.35A8,8,0,0,1,173.66,154.34Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="what-we-do-content">
+                        <h4>Reduce Engineering Hiring and Execution Risk</h4>
+                        <p>Minimize hiring and execution risk with our experienced team. We handle technical complexity so you focus on business growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FEATURES</span>
+                <h2 class="section-title">Everything you need to manage projects</h2>
+                <p class="section-description">Powerful features designed to help your team work smarter, not harder.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 5H7C5.89543 5 5 5.89543 5 7V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V7C19 5.89543 18.1046 5 17 5H15M9 5C9 6.10457 9.89543 7 11 7H13C14.1046 7 15 6.10457 15 5M9 5C9 3.89543 9.89543 3 11 3H13C14.1046 3 15 3.89543 15 5M12 12H15M12 16H15M9 12H9.01M9 16H9.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Task Management</h3>
+                    <p>Create, assign, and track tasks with ease. Set priorities, deadlines, and dependencies to keep everything organized.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Real-Time Collaboration</h3>
+                    <p>Work together seamlessly with live updates, comments, and file sharing. Everyone stays on the same page.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3V21H21M7 16L12 11L16 15L20 11M7 8H7.01M12 8H12.01M17 8H17.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Get insights into team performance, project progress, and productivity metrics with beautiful, easy-to-read dashboards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 2V6M16 2V6M3 10H21M5 4H19C20.1046 4 21 4.89543 21 6V20C21 21.1046 20.1046 22 19 22H5C3.89543 22 3 21.1046 3 20V6C3 4.89543 3.89543 4 5 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Timeline & Gantt Charts</h3>
+                    <p>Visualize project timelines, track milestones, and manage schedules with interactive Gantt charts.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 8A6 6 0 0 0 6 8C6 11.3137 12 19 12 19C12 19 18 11.3137 18 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M13.73 21C13.5542 21.3031 13.3019 21.5547 12.9982 21.7295C12.6946 21.9044 12.3504 21.9965 12 21.9965C11.6496 21.9965 11.3054 21.9044 11.0018 21.7295C10.6982 21.5547 10.4458 21.3031 10.27 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Smart Notifications</h3>
+                    <p>Stay informed with intelligent notifications for deadlines, updates, and important project changes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Advanced Security</h3>
+                    <p>Enterprise-grade security with role-based permissions, data encryption, and compliance standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">WHY CHOOSE US</span>
+                <h2 class="section-title">Built for modern teams</h2>
+                <p class="section-description">Experience the difference with a platform designed for today's workflow.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Built for speed with optimized performance. Load projects instantly and work without lag.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Works Everywhere</h3>
+                    <p>Access your projects from any device. Web, mobile, and desktop apps keep you connected.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 12H16M12 8V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Easy Integration</h3>
+                    <p>Connect with your favorite tools. Slack, Google Workspace, GitHub, and 100+ more integrations.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3V21H21M7 16L12 11L16 15L20 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Scale with You</h3>
+                    <p>From startup to enterprise, TrulyTech grows with your team. No limits, no compromises.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Reliable & Secure</h3>
+                    <p>Enterprise-grade security and 99.9% uptime guarantee. Your data is safe and always accessible.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon-wrapper">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Get help when you need it. Our dedicated support team is available around the clock.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">SERVICES</span>
+                <h2 class="section-title">Our Core Services</h2>
+                <p class="section-description">Comprehensive solutions to power your digital transformation</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12H4M20 12H22M12 2V4M12 20V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Web & Mobile Development</h3>
+                    <p class="service-description">Scalable, secure applications built with modern frameworks.</p>
+                </div>
+                <div class="service-card featured">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.663 17H20.337C20.5819 17 20.8172 16.9031 20.9984 16.7275C21.1796 16.5519 21.2933 16.3102 21.3166 16.0526L21.9932 7.05258C22.0151 6.81502 21.9972 6.57457 21.9407 6.3458C21.8842 6.11703 21.7903 5.90425 21.6646 5.71871C21.5389 5.53317 21.3842 5.37827 21.2089 5.25224C21.0335 5.12621 20.841 5.03151 20.6396 4.97289C20.4382 4.91428 20.2315 4.89275 20.0259 4.90934C19.8203 4.92593 19.6195 4.98035 19.433 5.07L16.5 6.5M9.663 17L6.5 18.5M9.663 17H3.66297C3.41814 17 3.18281 16.9031 3.00161 16.7275C2.82041 16.5519 2.70672 16.3102 2.68342 16.0526L2.00677 7.05258C1.98488 6.81502 2.00284 6.57457 2.0593 6.3458C2.11576 6.11703 2.20966 5.90425 2.3354 5.71871C2.46113 5.53317 2.61581 5.37827 2.79115 5.25224C2.9665 5.12621 3.15902 5.03151 3.36039 4.97289C3.56176 4.91428 3.76853 4.89275 3.97411 4.90934C4.1797 4.92593 4.38052 4.98035 4.56697 5.07L7.5 6.5M6.5 18.5L3.66297 17C3.41814 17 3.18281 16.9031 3.00161 16.7275C2.82041 16.5519 2.70672 16.3102 2.68342 16.0526L2.00677 7.05258C1.98488 6.81502 2.00284 6.57457 2.0593 6.3458C2.11576 6.11703 2.20966 5.90425 2.3354 5.71871C2.46113 5.53317 2.61581 5.37827 2.79115 5.25224C2.9665 5.12621 3.15902 5.03151 3.36039 4.97289C3.56176 4.91428 3.76853 4.89275 3.97411 4.90934C4.1797 4.92593 4.38052 4.98035 4.56697 5.07L7.5 6.5M6.5 18.5V21M16.5 6.5L19.433 5.07C19.6195 4.98035 19.8203 4.92593 20.0259 4.90934C20.2315 4.89275 20.4382 4.91428 20.6396 4.97289C20.841 5.03151 21.0335 5.12621 21.2089 5.25224C21.3842 5.37827 21.5389 5.53317 21.6646 5.71871C21.7903 5.90425 21.8842 6.11703 21.9407 6.3458C21.9972 6.57457 22.0151 6.81502 21.9932 7.05258L21.3166 16.0526C21.2933 16.3102 21.1796 16.5519 20.9984 16.7275C20.8172 16.9031 20.5819 17 20.337 17H16.5M16.5 6.5V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>AI / ML Solutions</h3>
+                    <p class="service-description">Applied AI for real-world use cases including vision, automation, and personalization.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 15C3 16.6569 4.34315 18 6 18H7C8.65685 18 10 16.6569 10 15V9C10 7.34315 8.65685 6 7 6H6C4.34315 6 3 7.34315 3 9V15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M14 15C14 16.6569 15.3431 18 17 18H18C19.6569 18 21 16.6569 21 15V9C21 7.34315 19.6569 6 18 6H17C15.3431 6 14 7.34315 14 9V15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Cloud & DevOps</h3>
+                    <p class="service-description">AWS-based infrastructure, containerization, and deployment automation.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>MVP & Product Engineering</h3>
+                    <p class="service-description">From idea validation to production-ready platforms.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 8V12L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>API Development & Integration</h3>
+                    <p class="service-description">RESTful APIs, microservices architecture, and seamless third-party integrations.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>UI/UX Design & Consulting</h3>
+                    <p class="service-description">User-centered design, prototyping, and design system development for exceptional user experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">TESTIMONIALS</span>
+                <h2 class="section-title">Loved by teams worldwide</h2>
+                <p class="section-description">See what our customers have to say about TrulyTech</p>
+            </div>
+            <div class="testimonials-carousel">
+                <div class="testimonials-track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"TrulyTech transformed how our team collaborates. We've cut project delivery time by 40% and everyone loves using it."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Sarah Martinez" />
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Sarah Martinez</div>
+                                <div class="author-role">Product Manager, TechCorp</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"The best product engineering partner we've worked with. Intuitive solutions, powerful results, and it just works. Highly recommend!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://via.placeholder.com/80" alt="James Davis" />
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">James Davis</div>
+                                <div class="author-role">CTO, StartupHub</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"TrulyTech's solutions helped us identify bottlenecks we didn't know existed. Game changer for our productivity."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Emily Wilson" />
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Emily Wilson</div>
+                                <div class="author-role">Team Lead, DesignStudio</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"Simple to use, powerful features, and excellent support. TrulyTech is everything we needed and more."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Michael Roberts" />
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Michael Roberts</div>
+                                <div class="author-role">Founder, InnovateLab</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"The mobile app is fantastic. I can manage projects on the go, and the sync is seamless across all devices."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Alex Lee" />
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Alex Lee</div>
+                                <div class="author-role">Operations Director, CloudTech</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-text">"Implementation was smooth, and the team was up and running in days. The ROI has been incredible for us."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Rachel Kim" />
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Rachel Kim</div>
+                                <div class="author-role">VP Engineering, DataFlow</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-prev" aria-label="Previous testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="carousel-dots"></div>
+                    <button class="carousel-btn carousel-next" aria-label="Next testimonial">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">TrulyTech</div>
+                    <p>Product Engineering & AI Solutions Partner for startups and growing companies.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="GitHub">💻</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#benefits">Benefits</a></li>
+                            <li><a href="#">Integrations</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">API Docs</a></li>
+                            <li><a href="#">Community</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Security</a></li>
+                            <li><a href="#">Compliance</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 TrulyTech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
